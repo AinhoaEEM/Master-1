@@ -1,11 +1,13 @@
 <script setup>
-import Accueil from './views/Accueil.vue'
+import './styles/streamme.css'
+import BandeauInvitations from './components/BandeauInvitations.vue'
 </script>
 
 <template>
   <v-app>
     <v-main class="pa-0">
-      <Accueil />
+      <router-view />
     </v-main>
+    <BandeauInvitations />
   </v-app>
 </template>
